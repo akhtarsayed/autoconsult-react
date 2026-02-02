@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AutoConsult | Premier Automotive Consulting</title>
+    <meta name="description"
+        content="Expert automotive consulting services for dealerships, manufacturers, and private clients. Optimizing performance and profitability.">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Open+Sans:wght@400;600&display=swap"
+        rel="stylesheet">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="header" id="header">
+        <div class="container header-container">
+            <div class="logo">
+                <a href="index.html">Auto<span>Consult</span></a>
+            </div>
+            <nav class="nav">
+                <ul class="nav-list" id="nav-list">
+                    <li><a href="index.html" class="nav-link active">Home</a></li>
+                    <li><a href="services.html" class="nav-link">Services</a></li>
+                    <li><a href="about.html" class="nav-link">About</a></li>
+                    <li><a href="cases.html" class="nav-link">Case Studies</a></li>
+                    <li><a href="contact.html" class="nav-link">Contact</a></li>
+                    <li class="nav-item-cta"><a href="contact.html" class="btn btn-primary nav-cta-btn">Free
+                            Consultation</a></li>
+                </ul>
+                <div class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+                <!-- Moved CTA inside nav-list for mobile logic, simpler to manage via CSS order or visibility -->
+            </nav>
+            <!-- CTA Button outside nav for desktop, we will add a second one inside nav for mobile or CSS move -->
+            <!-- Actually, cleaner approach: Put it inside nav-list as last item, and style accordingly -->
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+            <h1>Driving Automotive Excellence</h1>
+            <p>Strategic consulting for manufacturers, dealerships, and visionary leaders in the automotive industry.
+            </p>
+            <div class="hero-btns">
+                <a href="services.html" class="btn btn-primary">Our Services</a>
+                <a href="#about" class="btn btn-secondary">Learn More</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features / Value Prop -->
+    <section class="section-padding features">
+        <div class="container">
+            <div class="section-header text-center">
+                <h2>Why Choose AutoConsult?</h2>
+                <div class="divider"></div>
+            </div>
+            <!-- Grid will go here -->
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="icon-box">
+                        <!-- Simple SVG Icon: Strategy -->
+                        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M22 6c0-1.1-.9-2-2-2H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6z">
+                            </path>
+                            <path d="M16 2v4"></path>
+                            <path d="M8 2v4"></path>
+                            <circle cx="12" cy="14" r="3"></circle>
+                        </svg>
+                    </div>
+                    <h3>Strategic Consulting</h3>
+                    <p>Market analysis and strategic planning to position your automotive business for sustainable
+                        growth.</p>
+                    <a href="services.html" class="link-arrow">Read More &rarr;</a>
+                </div>
+                <div class="service-card">
+                    <div class="icon-box">
+                        <!-- Simple SVG Icon: Operations -->
+                        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <circle cx="12" cy="12" r="3"></circle>
+                            <path
+                                d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z">
+                            </path>
+                        </svg>
+                    </div>
+                    <h3>Operational Excellence</h3>
+                    <p>Optimizing supply supply chains, manufacturing processes, and dealership operations for peak
+                        efficiency.</p>
+                    <a href="services.html" class="link-arrow">Read More &rarr;</a>
+                </div>
+                <div class="service-card">
+                    <div class="icon-box">
+                        <!-- Simple SVG Icon: Digital -->
+                        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"></polyline>
+                        </svg>
+                    </div>
+                    <h3>Digital Transformation</h3>
+                    <p>Leveraging AI, data analytics, and modern tech stacks to drive innovation.</p>
+                    <a href="services.html" class="link-arrow">Read More &rarr;</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="section-padding cta-section text-center">
+        <div class="container">
+            <h2>Ready to Accelerate Your Business?</h2>
+            <p>Join the leading automotive companies optimizing their future with AutoConsult.</p>
+            <a href="contact.html" class="btn btn-light">Schedule Your Strategy Session</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 AutoConsult. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Services | AutoConsult</title>
+    <meta name="description"
+        content="Comprehensive automotive consulting including strategy, operations, and digital transformation.">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Open+Sans:wght@400;600&display=swap"
+        rel="stylesheet">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .page-header {
+            background-color: var(--color-primary);
+            color: var(--color-text-light);
+            padding: 120px 0 60px;
+            text-align: center;
+        }
+
+        .service-detail {
+            display: grid;
+            gap: 2rem;
+            margin-bottom: 4rem;
+        }
+
+        @media (min-width: 768px) {
+            .service-detail {
+                grid-template-columns: 1fr 1fr;
+                align-items: center;
+            }
+
+            .service-detail:nth-child(even) .detail-content {
+                order: 2;
+            }
+
+            .service-detail:nth-child(even) .detail-image {
+                order: 1;
+            }
+        }
+
+        .detail-image {
+            background-color: #ddd;
+            height: 300px;
+            /* Placeholder for real image */
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #777;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="header" id="header">
+        <div class="container header-container">
+            <div class="logo">
+                <a href="index.html">Auto<span>Consult</span></a>
+            </div>
+            <nav class="nav">
+                <ul class="nav-list" id="nav-list">
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="services.html" class="nav-link active">Services</a></li>
+                    <li><a href="about.html" class="nav-link">About</a></li>
+                    <li><a href="cases.html" class="nav-link">Case Studies</a></li>
+                    <li><a href="contact.html" class="nav-link">Contact</a></li>
+                    <li class="nav-item-cta"><a href="contact.html" class="btn btn-primary nav-cta-btn">Free
+                            Consultation</a></li>
+                </ul>
+                <div class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <header class="page-header">
+        <div class="container">
+            <h1>Our Consulting Services</h1>
+            <p>Tailored solutions to drive your automotive business forward.</p>
+        </div>
+    </header>
+
+    <!-- Services Content -->
+    <section class="section-padding">
+        <div class="container">
+
+            <!-- Service 1 -->
+            <div class="service-detail">
+                <div class="detail-content">
+                    <h2>Strategic Consulting</h2>
+                    <p>In a rapidly evolving market, clear direction is essential. We help you define your vision and
+                        execute it with precision.</p>
+                    <ul>
+                        <li>Market Entry Strategy</li>
+                        <li>Brand Positioning</li>
+                        <li>Mergers & Acquisitions support</li>
+                        <li>Sustainability Roadmap</li>
+                    </ul>
+                </div>
+                <div class="detail-image">
+                    <img src="assets/images/service-strategy.png" alt="Strategic Consulting Meeting">
+                </div>
+            </div>
+
+            <!-- Service 2 -->
+            <div class="service-detail">
+                <div class="detail-image">
+                    <img src="assets/images/service-operations.png" alt="Automotive Factory Operations">
+                </div>
+                <div class="detail-content">
+                    <h2>Operational Excellence</h2>
+                    <p>Efficiency is the engine of profitability. We optimize every layer of your operation, from supply
+                        chain to showroom floor.</p>
+                    <ul>
+                        <li>Lean Manufacturing</li>
+                        <li>Supply Chain Optimization</li>
+                        <li>Inventory Management</li>
+                        <li>Quality Assurance Systems</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Service 3 -->
+            <div class="service-detail">
+                <div class="detail-content">
+                    <h2>Digital Transformation</h2>
+                    <p>Embrace the future of mobility with cutting-edge digital solutions that enhance customer
+                        experience and operational agility.</p>
+                    <ul>
+                        <li>Data Analytics & BI</li>
+                        <li>CRM Implementation</li>
+                        <li>E-commerce Solutions</li>
+                        <li>Connected Car Strategies</li>
+                    </ul>
+                </div>
+                <div class="detail-image">
+                    <img src="assets/images/service-digital.png" alt="Digital Dashboard Analytics">
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="section-padding cta-section text-center">
+        <div class="container">
+            <h2>Need a Custom Solution?</h2>
+            <p>Contact us today to discuss your specific challenges and goals.</p>
+            <a href="contact.html" class="btn btn-light">Get in Touch</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 AutoConsult. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>
